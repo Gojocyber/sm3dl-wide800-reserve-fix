@@ -1,0 +1,16 @@
+Author: GoJo-San
+Version:
+  Major: 0
+  Minor: 1
+  Revision: 0
+Targets:
+  - 0x00054000
+Title: SM3DL US v0.1-beta reserve item fix
+Summary: BETA UNTESTED reserve-item/flower centering for Wide 800x240
+Description: |
+  Beta, untested on hardware. Requires the Wide 800x240
+  code.ips (core+layout+CaptureScreen). Verifies IPS words
+  before hooking; no hooks on mismatch. SELECT+START
+  writes counters to sd:/sm3dl-us-v0.1-beta.log.
+Compatibility: Console
+MemorySize: 5MiB

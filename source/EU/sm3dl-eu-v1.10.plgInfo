@@ -1,0 +1,18 @@
+Author: Muse
+Version:
+  Major: 1
+  Minor: 10
+  Revision: 0
+Targets:
+  - 0x00053F00
+Title: SM3DL EU v1.10 selector + CaptureScreen fix
+Summary: Original/Wide selector, CaptureScreen verify, flower viewport fix, map/touch census
+Description: |
+  Current boot stays Wide through code.ips (byte-identical
+  to v0.97-v1.05). R+SELECT opens Original/Wide selector.
+  v1.05 bottom flower viewport fix kept (all matching
+  bursts). Census window0 at t>=15s on world map, window1
+  on first touch after that (tap reserve flower in level),
+  then SELECT+START finishes the log.
+Compatibility: Console
+MemorySize: 5MiB

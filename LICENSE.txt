@@ -1,0 +1,19 @@
+Copyright (c) 2026 GoJo-San. All rights reserved.
+
+This project, including its source code, patches, plugins, documentation and
+release files, is the property of GoJo-San unless otherwise credited below.
+
+Source code is provided for viewing and reference only. No permission is
+granted to copy, redistribute, modify, publish, sublicense, sell, or use this
+work in another project, in whole or in part, without prior written permission
+from GoJo-San.
+
+End users may download official releases from GoJo-San and use them with their
+own legally obtained copy of the game. No game files are included.
+
+Credits:
+- Wide 800x240 method by Raihwy3.
+- Thanks to metroid maniac for shared sources/method.
+
+Credited contributors retain rights in their own work. This licence does not
+transfer ownership of credited third-party work to GoJo-San.
